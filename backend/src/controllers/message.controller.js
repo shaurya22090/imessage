@@ -58,7 +58,6 @@ export async function getConversationsForSidebar(req, res) {
       { $unwind: "$user" },
       { $replaceRoot: { newRoot: "$user" } },
       { $project: { clerkId: 0 } },
-      s,
     ]);
 
     res.status(200).json(conversations);
