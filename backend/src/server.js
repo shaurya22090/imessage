@@ -32,7 +32,7 @@ app.use(cors({ origin: frontendURL, credentials: true }));
 app.use(express.json());
 app.use(clerkMiddleware());
 
-app.get("/Health", (req, res) => {
+app.get("/health", (req, res) => {
   res.status(200).json({ ok: true });
 });
 
